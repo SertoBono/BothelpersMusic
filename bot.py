@@ -21,7 +21,7 @@ from yt_dlp import YoutubeDL
 logging.basicConfig(level=logging.INFO)
 log = logging.getLogger("scbot")
 
-BOT_TOKEN = os.environ["BOT_TOKEN"]
+BOT_TOKEN = os.getenv("BOT_TOKEN") or "8285429936:AAF2Okvy5elIAtfmKCB31E486UGctom-9Q0"
 # Telegram ID через запятую. Пусто = бот доступен всем.
 ALLOWED_USERS = {
     int(x) for x in os.getenv("ALLOWED_USERS", "").replace(" ", "").split(",") if x
